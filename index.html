@@ -1,0 +1,762 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebGIS Status Gizi Balita - Jawa Tengah</title>
+
+    <meta name="description" content="Pemetaan dan Analisis Spasial Status Gizi Balita Berdasarkan Kabupaten/Kota di Provinsi Jawa Tengah">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">G</div>
+
+            <div>
+                <h2>GIZI<span>MAP</span></h2>
+                <small>WEBGIS JAWA TENGAH</small>
+            </div>
+        </div>
+
+        <div class="menu-title">MENU UTAMA</div>
+
+        <nav class="navigation">
+
+            <a href="#beranda" class="nav-link active">
+                <span>⌂</span>
+                Beranda
+            </a>
+
+            <a href="#peta" class="nav-link">
+                <span>▦</span>
+                Eksplorasi Peta
+            </a>
+
+            <a href="#tabel" class="nav-link">
+                <span>▤</span>
+                Tabel Statistik
+            </a>
+
+            <a href="#tentang" class="nav-link">
+                <span>ⓘ</span>
+                Tentang Sistem
+            </a>
+
+        </nav>
+
+        <div class="sidebar-info">
+            <div class="info-icon">◎</div>
+
+            <h4>Data Terpadu</h4>
+
+            <p>
+                Informasi spasial status gizi balita
+                kabupaten/kota di Jawa Tengah.
+            </p>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            Sistem Informasi Geografis
+
+            <small>DATA TAHUN 2025</small>
+        </div>
+
+    </aside>
+
+
+    <!-- KONTEN UTAMA -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                SIG <span>/</span> Dashboard
+            </div>
+
+            <div class="topbar-right">
+                <span class="status-dot"></span>
+                Provinsi Jawa Tengah
+
+                <span class="year-badge">2025</span>
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero" id="beranda">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span></span>
+                    SISTEM INFORMASI GEOGRAFIS
+                </div>
+
+                <h1>
+                    Pemetaan dan Analisis Spasial
+                    <em>Status Gizi Balita</em>
+                </h1>
+
+                <h3>
+                    Berdasarkan Kabupaten/Kota di Provinsi Jawa Tengah
+                </h3>
+
+                <p>
+                    Jelajahi persebaran indikator status gizi balita
+                    melalui peta interaktif untuk memahami kondisi
+                    dan perbedaan antarwilayah di Provinsi Jawa Tengah.
+                </p>
+
+                <div class="author-card">
+
+                    <div class="author-avatar">MZ</div>
+
+                    <div class="author-info">
+                        <span class="author-label">DISUSUN OLEH</span>
+                        <strong>Muhamad Zidan</strong>
+                        <span class="author-npm">NPM: 24670052</span>
+                    </div>
+
+                </div>
+
+                <a href="#peta" class="primary-button">
+                    Jelajahi Peta
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-circle circle-one"></div>
+                <div class="visual-circle circle-two"></div>
+
+                <div class="map-illustration">
+
+                    <div class="map-heading">
+                        <span>JAWA TENGAH</span>
+                        <span>⌖</span>
+                    </div>
+
+                    <div class="map-placeholder">
+                        <div class="map-shape"></div>
+
+                        <span class="map-point point-1"></span>
+                        <span class="map-point point-2"></span>
+                        <span class="map-point point-3"></span>
+                        <span class="map-point point-4"></span>
+                        <span class="map-point point-5"></span>
+                    </div>
+
+                    <div class="map-caption">
+                        ● PETA TEMATIK INTERAKTIF
+                    </div>
+
+                </div>
+
+                <div class="floating-card">
+                    <strong>35</strong>
+                    <span>Kabupaten/Kota</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTIK -->
+        <section class="statistics">
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">▦</div>
+
+                <div>
+                    <span>Wilayah Analisis</span>
+                    <h2>35 <small>Kab/Kota</small></h2>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">⌖</div>
+
+                <div>
+                    <span>Cakupan Wilayah</span>
+                    <h2>Jawa Tengah</h2>
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-icon orange">▤</div>
+
+                <div>
+                    <span>Indikator Pemetaan</span>
+                    <h2>11 <small>Peta Tematik</small></h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DAFTAR PETA -->
+        <section class="map-section" id="peta">
+
+            <div class="section-header">
+
+                <div>
+                    <div class="eyebrow dark">
+                        PETA TEMATIK
+                    </div>
+
+                    <h2>Eksplorasi Peta Status Gizi</h2>
+
+                    <p>
+                        Pilih indikator untuk membuka peta interaktif
+                        hasil pengolahan QGIS.
+                    </p>
+                </div>
+
+                <div class="map-counter">
+                    <strong id="mapCount">11</strong>
+                    <span>peta tersedia</span>
+                </div>
+
+            </div>
+
+
+            <!-- PENCARIAN DAN FILTER -->
+            <div class="toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari indikator peta..."
+                    >
+                </div>
+
+                <div class="filter-box">
+
+                    <label for="categoryFilter">
+                        Kelompok:
+                    </label>
+
+                    <select id="categoryFilter">
+
+                        <option value="semua">
+                            Semua Indikator
+                        </option>
+
+                        <option value="jumlah">
+                            Jumlah
+                        </option>
+
+                        <option value="persentase">
+                            Persentase
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- KARTU PETA -->
+            <div class="map-grid" id="mapGrid">
+
+                <!-- 1 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="diukur tinggi badan balita"
+                    href="web/Diukur%20tinggi%20badan/index.html"
+                >
+
+                    <div class="card-icon teal">↕</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Diukur Tinggi Badan</h3>
+
+                        <p>
+                            Persebaran jumlah balita yang diukur
+                            tinggi badannya.
+                        </p>
+
+                        <span class="open-link">
+                            Buka Peta ↗
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 2 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="jumlah balita ditimbang"
+                    href="web/JUMLAH%20Balita%20ditimbang/index.html"
+                >
+
+                    <div class="card-icon blue">⚖</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Balita Ditimbang</h3>
+
+                        <p>
+                            Persebaran jumlah balita yang telah
+                            ditimbang.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 3 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="berat badan balita kurang"
+                    href="web/JUMLAH%20Berat%20badan%20balita%20kurang/index.html"
+                >
+
+                    <div class="card-icon orange">↓</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Berat Badan Balita Kurang</h3>
+
+                        <p>
+                            Jumlah balita dengan kategori
+                            berat badan kurang.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 4 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="jumlah stunting"
+                    href="web/JUMLAH%20Stunting/index.html"
+                >
+
+                    <div class="card-icon rose">⌁</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Jumlah Stunting</h3>
+
+                        <p>
+                            Persebaran jumlah balita stunting
+                            berdasarkan wilayah.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 5 -->
+                <a
+                    class="map-card"
+                    data-category="persentase"
+                    data-search="persentase berat badan balita kurang"
+                    href="web/PRESENTASE%20Berat%20badan%20balita%20kurang/index.html"
+                >
+
+                    <div class="card-icon violet">%</div>
+
+                    <div class="card-content">
+
+                        <span class="category">PERSENTASE BALITA</span>
+
+                        <h3>Berat Badan Balita Kurang</h3>
+
+                        <p>
+                            Persentase balita dengan kategori
+                            berat badan kurang.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 6 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="jumlah balita diukur"
+                    href="web/JUMLAH%20Balita%20diukur/index.html"
+                >
+
+                    <div class="card-icon teal">⌗</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Balita Diukur</h3>
+
+                        <p>
+                            Persebaran jumlah balita yang
+                            menjadi sasaran pengukuran.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 7 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="jumlah balita gizi kurang"
+                    href="web/JUMLAH%20Balita%20gizi%20kurang/index.html"
+                >
+
+                    <div class="card-icon orange">⌄</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Balita Gizi Kurang</h3>
+
+                        <p>
+                            Jumlah balita dengan kategori
+                            gizi kurang.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 8 -->
+                <a
+                    class="map-card"
+                    data-category="persentase"
+                    data-search="persentase balita gizi kurang"
+                    href="web/PRESENTASE%20Balita%20gizi%20kurang/index.html"
+                >
+
+                    <div class="card-icon violet">%</div>
+
+                    <div class="card-content">
+
+                        <span class="category">PERSENTASE BALITA</span>
+
+                        <h3>Balita Gizi Kurang</h3>
+
+                        <p>
+                            Persentase balita dengan kategori
+                            gizi kurang.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 9 -->
+                <a
+                    class="map-card"
+                    data-category="jumlah"
+                    data-search="jumlah balita gizi buruk"
+                    href="web/JUMLAH%20Balita%20gizi%20buruk/index.html"
+                >
+
+                    <div class="card-icon rose">!</div>
+
+                    <div class="card-content">
+
+                        <span class="category">JUMLAH BALITA</span>
+
+                        <h3>Balita Gizi Buruk</h3>
+
+                        <p>
+                            Jumlah balita dengan kategori
+                            gizi buruk.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 10 -->
+                <a
+                    class="map-card"
+                    data-category="persentase"
+                    data-search="persentase balita gizi buruk"
+                    href="web/PRESENTASE%20Balita%20gizi%20buruk/index.html"
+                >
+
+                    <div class="card-icon violet">%</div>
+
+                    <div class="card-content">
+
+                        <span class="category">PERSENTASE BALITA</span>
+
+                        <h3>Balita Gizi Buruk</h3>
+
+                        <p>
+                            Persentase balita dengan kategori
+                            gizi buruk.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- 11 -->
+                <a
+                    class="map-card"
+                    data-category="persentase"
+                    data-search="persentase stunting"
+                    href="web/PRESENTASE%20Stunting/index.html"
+                >
+
+                    <div class="card-icon violet">%</div>
+
+                    <div class="card-content">
+
+                        <span class="category">PERSENTASE BALITA</span>
+
+                        <h3>Persentase Stunting</h3>
+
+                        <p>
+                            Persentase balita stunting
+                            berdasarkan wilayah.
+                        </p>
+
+                        <span class="open-link">Buka Peta ↗</span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+
+            <div id="emptyMessage" class="empty-message" hidden>
+                Tidak ditemukan indikator peta yang sesuai.
+            </div>
+
+        </section>
+
+
+        <!-- TENTANG -->
+        <!-- TABEL STATISTIK -->
+        <section class="data-section" id="tabel">
+
+            <div class="section-header">
+
+                <div>
+                    <div class="eyebrow dark">
+                        TABEL STATISTIK
+                    </div>
+
+                    <h2>Tabel Statistik Status Gizi Balita</h2>
+
+                    <p>
+                        Data status gizi balita (BB/U, TB/U, BB/TB)
+                        menurut kabupaten/kota di Provinsi Jawa Tengah, 2025.
+                    </p>
+                </div>
+
+                <div class="map-counter">
+                    <strong>35</strong>
+                    <span>kabupaten/kota</span>
+                </div>
+
+            </div>
+
+            <!-- RINGKASAN PROVINSI -->
+            <div class="prov-cards" id="provCards"></div>
+
+            <!-- TAB TABEL -->
+            <div class="data-tabs" id="dataTabs">
+                <button class="data-tab active" data-panel="panelLengkap">Data Lengkap</button>
+                <button class="data-tab" data-panel="panelDeskriptif">Statistik Deskriptif</button>
+                <button class="data-tab" data-panel="panelPeringkat">Peringkat per Indikator</button>
+            </div>
+
+            <!-- PANEL 1: DATA LENGKAP -->
+            <div class="data-panel active" id="panelLengkap">
+
+                <div class="toolbar">
+
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input type="text" id="tableSearch" placeholder="Cari kabupaten/kota...">
+                    </div>
+
+                    <div class="filter-box">
+                        <label for="tableGroup">Tampilkan:</label>
+                        <select id="tableGroup">
+                            <option value="semua">Semua Kolom</option>
+                            <option value="bbu">BB/U (Berat Badan Kurang)</option>
+                            <option value="tbu">TB/U (Pendek / Stunting)</option>
+                            <option value="bbtb">BB/TB (Gizi Kurang &amp; Gizi Buruk)</option>
+                        </select>
+                        <button class="download-btn" id="btnDownload">Unduh CSV</button>
+                    </div>
+
+                </div>
+
+                <div class="table-card">
+                    <div class="table-scroll">
+                        <table class="data-table" id="tblLengkap"></table>
+                    </div>
+                </div>
+                <p class="table-note">Klik judul kolom untuk mengurutkan. Baris “Provinsi Jawa Tengah” adalah angka agregat provinsi.</p>
+
+            </div>
+
+            <!-- PANEL 2: STATISTIK DESKRIPTIF -->
+            <div class="data-panel" id="panelDeskriptif">
+
+                <div class="table-card">
+                    <div class="table-scroll">
+                        <table class="data-table" id="tblDeskriptif"></table>
+                    </div>
+                </div>
+                <p class="table-note">Statistik dihitung dari 35 kabupaten/kota (tidak termasuk baris provinsi). Simpangan baku = populasi.</p>
+
+            </div>
+
+            <!-- PANEL 3: PERINGKAT -->
+            <div class="data-panel" id="panelPeringkat">
+
+                <div class="toolbar">
+                    <div class="filter-box">
+                        <label for="rankIndicator">Indikator:</label>
+                        <select id="rankIndicator"></select>
+                    </div>
+                </div>
+
+                <div class="table-card">
+                    <div class="table-scroll">
+                        <table class="data-table" id="tblPeringkat"></table>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="about-section" id="tentang">
+
+            <div class="about-icon">G</div>
+
+            <div>
+
+                <div class="eyebrow dark">
+                    TENTANG WEBGIS
+                </div>
+
+                <h2>
+                    Informasi Spasial Status Gizi Balita
+                </h2>
+
+                <p>
+                    WebGIS ini menyajikan pemetaan dan analisis
+                    spasial indikator status gizi balita berdasarkan
+                    kabupaten/kota di Provinsi Jawa Tengah.
+
+                    Data divisualisasikan melalui peta tematik
+                    yang diolah menggunakan QGIS dan dipublikasikan
+                    menggunakan QGIS2Web.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <span>
+                © 2025 WebGIS Status Gizi Balita
+            </span>
+
+            <span>
+                Dikembangkan dengan QGIS dan Leaflet
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
