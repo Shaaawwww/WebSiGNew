@@ -52,6 +52,11 @@
                 Tabel Statistik
             </a>
 
+            <a href="#rumus" class="nav-link">
+                <span>∑</span>
+                Rumus Perhitungan
+            </a>
+
             <a href="#tentang" class="nav-link">
                 <span>ⓘ</span>
                 Tentang Sistem
@@ -707,6 +712,20 @@
 
             </div>
 
+        </section>
+
+
+        <!-- RUMUS PERHITUNGAN -->
+        <section class="data-section" id="rumus">
+            <div class="section-header"><div>
+                <div class="eyebrow dark">RUMUS PERHITUNGAN</div>
+                <h2>Rumus dan Metode Analisis</h2>
+                <p>Mengacu pada bagian Metodologi artikel “Pemetaan dan Analisis Spasial Status Gizi Balita di Provinsi Jawa Tengah”.</p>
+            </div></div>
+<article class="formula-card"><h3>1. Persentase Indikator per Wilayah (Persamaan 1)</h3><div class="formula"><math display="block"><msub><mi>P</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mi>i</mi></msub></mrow><mrow><msub><mi>n</mi><mi>i</mi></msub></mrow></mfrac><mo>×</mo><mn>100%</mn></math></div><p><i>x<sub>i</sub></i> = jumlah balita pada kategori gizi tertentu; <i>n<sub>i</sub></i> = jumlah balita diukur di wilayah <i>i</i>.</p><div class="filter-box"><label for="calcArea">Wilayah:</label><select id="calcArea"></select><label for="calcInd">Indikator:</label><select id="calcInd"><option value="4">Stunting</option><option value="1">Berat badan kurang</option><option value="7">Gizi kurang</option><option value="9">Gizi buruk</option></select></div><p class="calc-result" id="calcResult" aria-live="polite"></p></article>
+<article class="formula-card"><h3>2. Persentase Tingkat Provinsi (Agregat)</h3><div class="formula"><math display="block"><mi>P</mi><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub></mrow><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>n</mi><mi>i</mi></msub></mrow></mfrac><mo>×</mo><mn>100%</mn></math></div><p>Dihitung dari penjumlahan 35 kabupaten/kota, bukan rerata persentase. Artikel menyatakannya dalam bentuk kalimat; di sini ditulis sebagai notasi.</p><div class="table-scroll"><table class="data-table"><thead><tr><th style="cursor:default">Indikator</th><th style="cursor:default">Σx</th><th style="cursor:default">Σn</th><th style="cursor:default">P</th></tr></thead><tbody><tr><td>Stunting</td><td>181.030</td><td>1.875.091</td><td>9,65%</td></tr><tr><td>Berat badan kurang</td><td>170.771</td><td>1.875.091</td><td>9,11%</td></tr><tr><td>Gizi kurang</td><td>89.477</td><td>1.875.091</td><td>4,77%</td></tr><tr><td>Gizi buruk</td><td>5.276</td><td>1.875.091</td><td>0,28%</td></tr></tbody></table></div></article>
+<article class="formula-card"><h3>3. Indeks Moran Global (Persamaan 2)</h3><div class="formula"><math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>n</mi></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub></mrow></mfrac><mo>·</mo><mfrac><mrow><munder><mo>∑</mo><mi>i</mi></munder><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>w</mi><mi>ij</mi></msub><msub><mi>z</mi><mi>i</mi></msub><msub><mi>z</mi><mi>j</mi></msub></mrow><mrow><munder><mo>∑</mo><mi>i</mi></munder><msubsup><mi>z</mi><mi>i</mi><mn>2</mn></msubsup></mrow></mfrac></math></div><p><i>n</i> = jumlah wilayah (35); <i>z<sub>i</sub></i> = selisih nilai wilayah <i>i</i> terhadap rerata; <i>w<sub>ij</sub></i> = bobot spasial; <i>S</i><sub>0</sub> = jumlah seluruh bobot.</p><p>Bobot <i>queen contiguity</i> distandarkan per baris (rata-rata 4,2 tetangga), signifikansi diuji dengan 9.999 permutasi (dua arah), dan nilai harapan I = –0,029.</p><div class="table-scroll"><table class="data-table"><thead><tr><th style="cursor:default">Variabel</th><th style="cursor:default">I</th><th style="cursor:default">z</th><th style="cursor:default">Nilai-p</th><th style="cursor:default">Kesimpulan</th></tr></thead><tbody><tr><td>Persentase stunting</td><td>0,411</td><td>3,77</td><td>&lt; 0,001</td><td>Mengelompok</td></tr><tr><td>Persentase berat badan kurang</td><td>0,121</td><td>1,34</td><td>0,174</td><td>Tidak signifikan</td></tr><tr><td>Persentase gizi kurang</td><td>0,391</td><td>3,57</td><td>&lt; 0,001</td><td>Mengelompok</td></tr><tr><td>Persentase gizi buruk</td><td>0,187</td><td>1,90</td><td>0,056</td><td>Tidak signifikan</td></tr><tr><td>Jumlah stunting</td><td>0,231</td><td>2,27</td><td>0,021</td><td>Mengelompok (lemah)</td></tr></tbody></table></div></article>
+<article class="formula-card"><h3>4. Metode Lain dalam Artikel</h3><p>Artikel menyebut metode berikut tanpa menuliskan rumusnya.</p><ul><li><b>Klasifikasi kuantil:</b> setiap indikator dibagi menjadi lima kelas, dihitung dari 35 wilayah.</li><li><b>LISA:</b> 999 permutasi, signifikansi 0,05 tanpa koreksi perbandingan ganda, kategori HH, LL, HL, dan LH. Pada stunting: HH Wonosobo; LL Demak, Jepara, Grobogan; LH Kebumen.</li><li><b>Korelasi peringkat Spearman (ρ):</b> berat badan kurang–gizi kurang 0,618; berat badan kurang–stunting 0,504; gizi kurang–gizi buruk 0,548; stunting–gizi kurang 0,133 (p = 0,446).</li></ul></article>
         </section>
 
 

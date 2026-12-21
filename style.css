@@ -1188,3 +1188,12 @@ body {
     }
 
 }
+
+/* RUMUS */
+.formula-card { background:#fff; border:1px solid var(--border); border-radius:14px; padding:22px; margin-top:18px; line-height:1.7; font-size:14px; min-width:0; }
+.formula-card h3 { margin-bottom:10px; }
+.formula-card p, .formula-card ul { margin:10px 0; }
+.formula-card ul { padding-left:20px; }
+.formula { overflow-x:auto; padding:16px; background:var(--background); border-left:3px solid var(--primary); border-radius:8px; font-size:19px; }
+.calc-result { font-weight:700; color:var(--primary-dark); }
+.formula-card .filter-box { flex-wrap:wrap; }

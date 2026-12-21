@@ -427,6 +427,27 @@ document.addEventListener("DOMContentLoaded", function () {
     renderPeringkat();
 
 
+    // ---------- Contoh hitung rumus persentase ----------
+    const calcArea = document.getElementById("calcArea");
+    const calcInd = document.getElementById("calcInd");
+
+    calcArea.innerHTML = DATA.map(function (r, i) {
+        return '<option value="' + i + '"' + (r.kode === "3307" ? " selected" : "") + '>' + r.nama + '</option>';
+    }).join("");
+
+    function hitung() {
+        const r = DATA[calcArea.value];
+        const x = r.v[Number(calcInd.value)];
+        const n = r.v[3];
+        document.getElementById("calcResult").textContent =
+            "P = (" + fmt(x, 0) + " / " + fmt(n, 0) + ") × 100% = " + fmt(x / n * 100, 2) + "%";
+    }
+
+    calcArea.addEventListener("change", hitung);
+    calcInd.addEventListener("change", hitung);
+    hitung();
+
+
     // ==================================
     // SELESAI
     // ==================================
